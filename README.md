@@ -92,10 +92,10 @@ The application generates:
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 📬 Contact
-- **GitHub:** [SaadAbdElGhaffar](https://github.com/SaadAbdElGhaffar)  
-- **LinkedIn:** [Saad Abd El-Ghaffar](https://www.linkedin.com/in/saadabdelghaffar/)  
-- **Email:** [saad.abdelghaffar.ai@gmail.com](mailto:saad.abdelghaffar.ai@gmail.com)  
-- **Kaggle:** [@abdocan](https://www.kaggle.com/abdocan)
+- **GitHub:** [jeevanandham](https://github.com/jeevanandham01)  
+- **LinkedIn:** [jeevanandham01](https://www.linkedin.com/in/jeevanandhampalanismay/)  
+- **Email:** [jeevanandhampalani@gamil.com](mailto:jeevanandhampalani@gamil.com)  
+
 
 ---
 
